@@ -2,10 +2,10 @@ import pkg from "pg";
 const { Pool } = pkg;
 
 export const pool = new Pool({
-  host: "<COMPLETAR>",
-  user: "<COMPLETAR>",
-  password: "<COMPLETAR>",
-  database: "<COMPLETAR>",
+  host: "ep-polished-sun-beqdqpwu-pooler.c-9.us-east-2.aws.neon.tech",
+  user: "neondb_owner",
+  password: "npg_Rf8XxTI0oQKF",
+  database: "neondb",
   port: 5432,
   ssl: {
     rejectUnauthorized: false,
