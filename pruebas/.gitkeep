@@ -1,0 +1,24 @@
+    Artistas
+    GET Artista por ID http://localhost:3000/artistas/1 GET
+    GET Albumes de artista http://localhost:3000/artistas/1/albumes GET
+    GET Canciones de artista http://localhost:3000/artistas/1/canciones GET
+    POST Crear artista http://localhost:3000/artistas POST {"nombre": "Artista Prueba"}
+    PUT Editar artista http://localhost:3000/artistas/ID_NUEVO PUT {"nombre": "Artista Editado"}
+    DELETE Eliminar artista http://localhost:3000/artistas/ID_NUEVO DELETE 
+
+    Albumes
+    GET Albumes http://localhost:3000/albumes GET
+    GET Album por ID http://localhost:3000/albumes/1 GET
+    GET Canciones de album http://localhost:3000/albumes/1/canciones GET
+    POST Crear album http://localhost:3000/albumes POST {"nombre": "Album Prueba", "artista": 1}
+    PUT Editar album http://localhost:3000/albumes/ID_NUEVO PUT {"nombre": "Album Editado", "artista": 1}
+    DELETE Eliminar album http://localhost:3000/albumes/ID_NUEVO DELETE 
+
+    Canciones
+    GET Canciones http://localhost:3000/canciones GET
+    GET Cancion por ID http://localhost:3000/canciones/1 GET
+    POST Crear cancion http://localhost:3000/canciones POST {"nombre": "Cancion Prueba", "album": 1, "duracion": 180}
+    PUT Editar cancion http://localhost:3000/canciones/ID_NUEVO PUT {"nombre": "Cancion Editada", "album": 1, "duracion": 210}
+    PUT Reproducir cancion http://localhost:3000/canciones/1/reproducir PUT 
+    DELETE Eliminar cancion http://localhost:3000/canciones/ID_NUEVO 
+
